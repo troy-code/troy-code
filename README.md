@@ -1,7 +1,1 @@
-- 👋 Hi, I’m @troy-code
-- 👀 I’m interested in bringing customers joy through tech products.
-- 🌱 I’m currently learning python, sql, and java. 
-- 💞️ I’m looking to collaborate on interesting projects that need a beginner to do some grunt work. 
-- 📫 message me here!
-
-
+Hi, I'm Tim 👋 — a Product & Marketing Analyst with a background in computer science (MS, Georgia Tech) and a specialty in SQL. I've spent the last few years working across analytics and growth at tech companies, and I'm currently expanding into machine learning and data science through hands-on projects. Always interested in connecting with people working on data-driven products.
