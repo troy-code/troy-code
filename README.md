@@ -5,7 +5,7 @@ background in the hard sciences. I've spent the last several years working acros
 growth at tech companies ranging from Series C startups to public companies — specializing in SQL, 
 experimentation, and building data infrastructure that actually gets used.
 
-I'm currently deepening my skills in machine learning and data science through hands-on projects, 
+I'm currently deepening my skills in AI, machine learning, and data science through hands-on projects, 
 and am always interested in connecting with people working on data-driven products.
 
 📍 Portland, OR · 📄 [LinkedIn](https://linkedin.com/in/timroyer/)
