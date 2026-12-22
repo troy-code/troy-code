@@ -1,14 +1,17 @@
 # Hi, I'm Tim 👋
 
-I'm a Senior Product & Marketing Analyst with an MS in Computer Science from Georgia Tech and a 
-background in the hard sciences. I've spent the last several years working across analytics and 
-growth at tech companies ranging from Series C startups to public companies — specializing in SQL, 
-experimentation, and building data infrastructure that actually gets used.
-
-I'm currently deepening my skills in AI, machine learning, and data science through hands-on projects, 
-and am always interested in connecting with people working on data-driven products.
+I'm a product and marketing analyst who likes finding the answer behind a business question, mostly through experiments and causal inference. I've worked at companies from Series C startups to public companies, and before analytics I was a product manager. I have a M.S. in Computer Science from Georgia Tech and a B.S. in Chemical Engineering from UCLA.
 
 📍 Portland, OR · 📄 [LinkedIn](https://linkedin.com/in/timroyer/)
+
+---
+
+## 📂 Featured Projects
+
+### 🔐 [Knowledge Assistant](https://github.com/troy-code/knowledge-assistant) · Work in progress
+An internal knowledge assistant that answers questions from company documents with cited sources, and shows each person only what their role allows. One shared service handles access control and audit logging for three front ends: an HTTP API, an MCP server for Claude Code, and a Slack bot that limits channel answers to public documents.
+
+**Built with:** Python · Claude Code · FastAPI · Anthropic API · Chroma · MCP · Slack Bolt · SQLite · GitHub Actions · RAG 
 
 ---
 
@@ -24,15 +27,12 @@ and am always interested in connecting with people working on data-driven produc
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+- **Analysis:** A/B testing, difference-in-differences, synthetic control, segmentation, retention
+- **Data:** SQL, Python, Jupyter, Snowflake, Redshift, dbt
+- **Visualization:** Tableau, Looker, Hex, Sigma
+- **AI tools:** Claude Code, Cursor
 ---
 
-## 📂 Featured Projects
 
-*Coming soon — building out ML and data science projects.*
 
----
 
-## 📬 Let's Connect
-
-I'm currently open to Senior Analyst and Lead Analyst roles in product or marketing analytics.
-Feel free to reach out on [LinkedIn](https://linkedin.com/in/timroyer/).
