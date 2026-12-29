@@ -27,10 +27,10 @@ An internal knowledge assistant that answers questions from company documents wi
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-- **Analysis:** A/B testing, difference-in-differences, synthetic control, segmentation, retention
+- **Analysis:** A/B testing, difference-in-difference, synthetic control, segmentation, retention
 - **Data:** SQL, Python, Jupyter, Snowflake, Redshift, dbt
-- **Visualization:** Tableau, Looker, Hex, Sigma
-- **AI tools:** Claude Code, Cursor
+- **Visualization:** Tableau, Looker, Hex, Sigma, Periscope, Omni
+- **AI tools:** Claude Code, Cursor, ChatGPT, Copilot
 ---
 
 
