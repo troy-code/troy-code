@@ -30,7 +30,7 @@ An internal knowledge assistant that answers questions from company documents wi
 - **Analysis:** A/B testing, difference-in-difference, synthetic control, segmentation, retention
 - **Data:** SQL, Python, Jupyter, Snowflake, Redshift, dbt
 - **Visualization:** Tableau, Looker, Hex, Sigma, Periscope, Omni
-- **AI tools:** Claude Code, Cursor, ChatGPT, Copilot
+- **AI tools:** Claude Code, Cursor, ChatGPT, Copilot, Gemini
 ---
 
 
