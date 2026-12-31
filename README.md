@@ -1,6 +1,6 @@
 # Hi, I'm Tim 👋
 
-I'm a product and marketing analyst who likes finding the answer behind a business question, mostly through experiments and causal inference. I've worked at companies from Series C startups to public companies, and before analytics I was a product manager. I have a M.S. in Computer Science from Georgia Tech and a B.S. in Chemical Engineering from UCLA.
+I'm a product and marketing analyst who likes finding the answer behind a business question. I define success metrics, set up the tracking to measure them, and run A/B tests to help teams decide what to do next. I've worked at companies from Series C startups to public companies, and before analytics I was a product manager. I have an M.S. in Computer Science from Georgia Tech and a B.S. in Chemical Engineering from UCLA.
 
 📍 Portland, OR · 📄 [LinkedIn](https://linkedin.com/in/timroyer/)
 
