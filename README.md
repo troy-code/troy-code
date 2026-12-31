@@ -8,6 +8,11 @@ I'm a product and marketing analyst who likes finding the answer behind a busine
 
 ## 📂 Featured Projects
 
+### 🧪 [One-Tap Rebook A/B Test](https://github.com/troy-code/rebook-experiment) · Synthetic data
+Should a business-travel platform launch one-tap rebooking? I designed and analyzed a simulated experiment across 6,000 company accounts, covering metrics, power, decision rules and a guardrail. The call: don't launch yet. A 4.1% lift in bookings was promising, but the test was too small to confirm it. [Experiment plan](https://github.com/troy-code/rebook-experiment/blob/main/EXPERIMENT_PLAN.md) · [Decision memo](https://github.com/troy-code/rebook-experiment/blob/main/MEMO.md)
+
+**Built with:** SQL · DuckDB · Python · pandas · SciPy · CUPED · Claude Code
+
 ### 🔐 [Knowledge Assistant](https://github.com/troy-code/knowledge-assistant) · Work in progress
 An internal knowledge assistant that answers questions from company documents with cited sources, and shows each person only what their role allows. One shared service handles access control and audit logging for three front ends: an HTTP API, an MCP server for Claude Code, and a Slack bot that limits channel answers to public documents.
 
